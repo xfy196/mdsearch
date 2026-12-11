@@ -1,0 +1,24 @@
+{
+  "name": "mdsearch",
+  "version": "1.0.0",
+  "description": "Local Markdown note search CLI — scan, index, and search offline",
+  "type": "module",
+  "bin": {
+    "mdsearch": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "test": "bun test",
+    "build": "bun run build.ts"
+  },
+  "license": "MIT",
+  "engines": {
+    "bun": ">=1.2"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5"
+  }
+}
